@@ -1,6 +1,8 @@
 # Dev Tools
 
-A small local toolbox (Markdown, JSON, Regex, URL, Base64, Protobuf, UUID, time, diff). It runs as a **Chrome extension** or as a plain HTML file. The Markdown preview renders GitHub-flavored Markdown, and fenced `mermaid` blocks render as diagrams.
+A small local toolbox (Markdown, JSON, CSV, Regex, URL, Base64, Protobuf, UUID, time, diff). It runs as a **Chrome extension** or as a plain HTML file. The Markdown preview renders GitHub-flavored Markdown, and fenced `mermaid` blocks render as diagrams.
+
+The CSV tab is a quick viewer: drop a file, click Open, or paste text. It auto-detects the delimiter. The header row and row numbers stay in place while scrolling. Click a header to sort, type in the filter box to narrow rows, and drag a header edge to resize a column. Double-click a cell to edit it (Enter commits, Shift+Enter adds a line break, Esc cancels). Click a row number to select it for Add row / Delete row. **Save** writes back to the opened file after Chrome asks for permission. **Download** saves a copy. Tables over 10,000 matching rows show the first 10,000.
 
 ## Load as a Chrome extension
 
